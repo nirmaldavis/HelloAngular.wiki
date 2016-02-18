@@ -22,3 +22,6 @@ There are a few things to keep in mind when using ngApp:
 
 only one AngularJS application can be auto-bootstrapped per HTML document. The first ngApp found in the document will be used to define the root element to auto-bootstrap as an application. To run multiple applications in an HTML document you must manually bootstrap them using angular.bootstrap instead.
 AngularJS applications cannot be nested within each other.
+
+Reference : 
+* ngApp - https://docs.angularjs.org/api/ng/directive/ngApp
