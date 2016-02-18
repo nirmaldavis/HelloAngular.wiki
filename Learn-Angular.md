@@ -1,4 +1,4 @@
-Welcome to the HelloAngular wiki!
+Welcome to angular learning
 
 References : 
 * Angular Bootstrap - https://docs.angularjs.org/guide/bootstrap
