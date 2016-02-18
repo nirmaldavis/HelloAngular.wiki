@@ -28,3 +28,10 @@ Reference :
 
 #### ngStrictDi 
 ngStrictDi - if this attribute is present on the app element, the injector will be created in "strict-di" mode. This means that the application will fail to invoke functions which do not use explicit function annotation (and are thus unsuitable for minification), as described in the Dependency Injection guide, and useful debugging info will assist in tracking down the root of these bugs.
+
+### orderBy
+Orders a specified array by the expression predicate. It is ordered alphabetically for strings and numerically for numbers. 
+
+Example `ng-repeat="friend in friends | orderBy:'-age'"`
+
+Refer @ https://docs.angularjs.org/api/ng/filter/orderBy
