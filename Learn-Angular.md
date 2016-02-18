@@ -1,6 +1,24 @@
-Welcome to angular learning
+## Welcome to angular learning
+
+### Angular Bootstrap
+Angular initializes automatically upon DOMContentLoaded event or when the angular.js script is evaluated if at that time document.readyState is set to 'complete'. At this point Angular looks for the ngApp directive which designates your application root. If the ngApp directive is found then Angular will:
+
+* load the module associated with the directive.
+* create the application injector
+* compile the DOM treating the ngApp directive as the root of the compilation. This allows you to tell it to treat only a portion of the DOM as an Angular application.
+
+![Angular stratup](https://docs.angularjs.org/img/guide/concepts-startup.png)
 
 References : 
 * Angular Bootstrap - https://docs.angularjs.org/guide/bootstrap
 
-![Angular stratup](https://docs.angularjs.org/img/guide/concepts-startup.png)
+
+
+### ngApp
+
+Use this directive to auto-bootstrap an AngularJS application. The ngApp directive designates the root element of the application and is typically placed near the root element of the page - e.g. on the `<body> or <html> ` tags.
+
+There are a few things to keep in mind when using ngApp:
+
+only one AngularJS application can be auto-bootstrapped per HTML document. The first ngApp found in the document will be used to define the root element to auto-bootstrap as an application. To run multiple applications in an HTML document you must manually bootstrap them using angular.bootstrap instead.
+AngularJS applications cannot be nested within each other.
